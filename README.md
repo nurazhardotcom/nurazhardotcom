@@ -8,4 +8,3 @@ Singapore (UTC+8) · Full-Time (Hybrid, Onsite & Remote) · Singapore Citizen (N
 - **Portfolio & Verified Timeline:** [nurazhar.com](https://nurazhar.com)
 - **Production RCA Case Studies:** [nurazhar.com/ops-case-studies](https://nurazhar.com/ops-case-studies)
 - **LinkedIn:** [linkedin.com/in/nur-azhar](https://www.linkedin.com/in/nur-azhar)
-- **Contact:** [career@nurazhar.com](mailto:career@nurazhar.com)
